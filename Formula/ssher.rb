@@ -5,21 +5,21 @@
 class Ssher < Formula
   desc "Ultimate SSH configuration manager + sshpass replacement"
   homepage "https://github.com/johnniewhite/ssher"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.0/ssher_Darwin_amd64.tar.gz"
-      sha256 "d3746741f4357a0e04c45390b622fc9f65aa59a946f1b102b95b5b9e91386049"
+      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.1/ssher_Darwin_amd64.tar.gz"
+      sha256 "a0ec9d6a215d6164ab6112c3e3e303739fb2e1e4e6c5715792382dde795d1dd6"
 
       define_method(:install) do
         bin.install "ssher"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.0/ssher_Darwin_arm64.tar.gz"
-      sha256 "25f279306cfd04ec17c65b61619651689ffe77db7e2afcd8b43b3b5430226974"
+      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.1/ssher_Darwin_arm64.tar.gz"
+      sha256 "76578855d3eb791e5c44ddfcd5cf0cb29acecd0f2c27857a893180a7a606d5d9"
 
       define_method(:install) do
         bin.install "ssher"
@@ -29,15 +29,15 @@ class Ssher < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.0/ssher_Linux_amd64.tar.gz"
-      sha256 "6fefea561f129b05c76eeb270316f158d57549fdf3eb885c9d01a5cf73333a88"
+      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.1/ssher_Linux_amd64.tar.gz"
+      sha256 "18a6e8ba5e20d0e9cc1f76027aa5ab47203ba432f5004dca76a74c9c8be2e454"
       define_method(:install) do
         bin.install "ssher"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.0/ssher_Linux_arm64.tar.gz"
-      sha256 "bf72596523a00fa3b3063b497457c801dfd71b4fc0550dfe02a890c050917fd0"
+      url "https://github.com/johnniewhite/ssher/releases/download/v0.1.1/ssher_Linux_arm64.tar.gz"
+      sha256 "b4f47f471578f889a414b01ce5559cd2df44d70601b0ac4d2b942f2c951bb24a"
       define_method(:install) do
         bin.install "ssher"
       end
